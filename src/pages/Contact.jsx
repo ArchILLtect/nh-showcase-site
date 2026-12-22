@@ -106,6 +106,18 @@ const Contact = () => {
             ArchILLtect
           </a>
         </p>
+        <p className="text-gray-600 dark:text-gray-200">
+          Résumé:
+          <a
+            href="/NickHanson_Resume.pdf"
+            download
+            className="text-blue-500 hover:underline focus-visible:outline-none
+              focus-visible:ring-2 focus-visible:ring-blue-700 focus-visible:ring-offset-2
+              dark:focus-visible:ring-offset-gray-600"
+          >
+            Download Résumé
+          </a>
+        </p>
         <p className="text-gray-600 dark:text-gray-200 mt-3">
           Existing clients can also{" "}
           <Link to="/pay" className="text-blue-500 hover:underline">
